@@ -1,0 +1,539 @@
+<!doctype html>
+<!-- This site was created in Webflow. https://webflow.com --><!-- Last Published: Thu Feb 12 2026 22:12:42 GMT+0000 (Coordinated Universal Time) -->
+<html
+    data-wf-domain="help-help-center-template.webflow.io"
+    data-wf-page="65bbbab9429942ccca23b038"
+    data-wf-site="65b924124e7493c03bf2b001"
+    lang="ru"
+>
+    <head>
+        <meta charset="utf-8" />
+        <title>Справка — Поиск</title>
+        <meta
+            content="Ищите по справочному центру статьи, ответы на частые вопросы и материалы по вашей теме."
+            name="description"
+        />
+        <meta content="Справка — Поиск" property="og:title" />
+        <meta
+            content="Ищите по справочному центру статьи, ответы на частые вопросы и материалы по вашей теме."
+            property="og:description"
+        />
+        <meta content="Справка — Поиск" name="twitter:title" />
+        <meta
+            content="Ищите по справочному центру статьи, ответы на частые вопросы и материалы по вашей теме."
+            name="twitter:description"
+        />
+        <meta property="og:type" content="website" />
+        <meta content="summary_large_image" name="twitter:card" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <meta content="Webflow" name="generator" />
+        <link
+            href="css/style_main.min.css"
+            rel="stylesheet"
+            type="text/css"
+        />
+        <link href="https://fonts.googleapis.com" rel="preconnect" />
+        <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous" />
+        <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js" type="text/javascript"></script>
+        <script type="text/javascript">
+            WebFont.load({ google: { families: ["Roboto Mono:300,400,500,600,700"] } });
+        </script>
+        <script type="text/javascript">
+            !(function (o, c) {
+                var n = c.documentElement,
+                    t = " w-mod-";
+                (n.className += t + "js"),
+                    ("ontouchstart" in o || (o.DocumentTouch && c instanceof DocumentTouch)) &&
+                        (n.className += t + "touch");
+            })(window, document);
+        </script>
+        <link
+            href="img/favicon.svg"
+            rel="shortcut icon"
+            type="image/x-icon"
+        />
+        <link
+            href="img/favicon-apple.svg"
+            rel="apple-touch-icon"
+        />
+        <style>
+            * {
+                -webkit-font-smoothing: antialiased;
+                -moz-osx-font-smoothing: grayscale;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="page-wrapper">
+            <a href="index.html" class="top-bar w-inline-block"
+                ><img
+                    src="img/icon-celebration.svg"
+                    loading="eager"
+                    alt=""
+                    class="icon-2xs"
+                />
+                <div>Добро пожаловать в наш новый справочный центр</div></a
+            >
+            <div
+                data-w-id="ef91b9d7-92fa-36e0-73af-f651d83096f6"
+                data-animation="default"
+                data-collapse="medium"
+                data-duration="400"
+                data-easing="ease"
+                data-easing2="ease"
+                role="banner"
+                class="nav w-nav"
+            >
+                <div class="container container-nav">
+                    <a href="index.html" class="nav-brand w-nav-brand"
+                        ><img
+                            src="img/logo-help.svg"
+                            loading="lazy"
+                            alt=""
+                    /></a>
+                    <nav role="navigation" class="nav-menu w-nav-menu">
+                        <a href="categories.html" class="nav-link w-nav-link">Категории</a
+                        ><a href="faq.html" class="nav-link w-nav-link">Вопросы и ответы</a
+                        ><a href="support.html" class="nav-link w-nav-link">Поддержка</a
+                        ><a href="search-articles.html" aria-current="page" class="button-s w-inline-block w--current"
+                            ><img
+                                src="img/icon-search.svg"
+                                loading="lazy"
+                                alt=""
+                                class="icon-xs icon-xs-nav-link"
+                            />
+                            <div>Поиск</div></a
+                        >
+                    </nav>
+                    <div class="nav-menu-button w-nav-button">
+                        <div
+                            data-is-ix2-target="1"
+                            class="nav-menu-icon"
+                            data-w-id="2e49d18f-4ccc-54c6-b9c2-e59e7bf9a9dc"
+                            data-animation-type="lottie"
+                            data-src="img/lottie-nav.json"
+                            data-loop="0"
+                            data-direction="1"
+                            data-autoplay="0"
+                            data-renderer="svg"
+                            data-default-duration="2.0208333333333335"
+                            data-duration="0"
+                            data-loading="eager"
+                            data-ix2-initial-state="0"
+                        ></div>
+                    </div>
+                </div>
+            </div>
+            <header class="section section-hero">
+                <div class="container">
+                    <div class="hero-title hero-title-search">
+                        <h1 class="display-2xl">Поиск по статьям</h1>
+                        <form action="search-articles.html" class="form-row form-row-horizontal w-form">
+                            <input
+                                class="form-input w-input"
+                                maxlength="256"
+                                name="query"
+                                placeholder="Поиск по статьям…"
+                                type="search"
+                                id="search"
+                                required=""
+                            /><input type="submit" class="button button-form w-button" value="Найти" />
+                        </form>
+                        <p class="body-s">Популярные темы:<a href="search-articles.html?query=notifications" class="link-with-background">Уведомления</a>
+                            <a href="search-articles.html?query=profile" class="link-with-background">Профиль</a>
+                            <a href="search-articles.html?query=connection" class="link-with-background">Подключение</a>
+                        </p>
+                    </div>
+                </div>
+            </header>
+            <section class="section section-below-hero">
+                <div class="container container-center">
+                    <div class="w-layout-vflex v-flex-l">
+                        <h2 class="display-s">Популярные статьи</h2>
+                        <div class="featured-articles-wrapper w-dyn-list">
+                            <div role="list" class="featured-articles-list w-dyn-items">
+                                <div role="listitem" class="featured-articles-item w-dyn-item">
+                                    <a
+                                        data-w-id="45faef16-4761-dc0e-9091-6eb239ca8045"
+                                        href="how-does-our-payments-work.html"
+                                        class="card w-inline-block"
+                                        ><div class="article-card">
+                                            <div class="title-l">
+                                                <div class="w-layout-vflex v-flex-xs">
+                                                    <h3 class="display-xs">Как работают наши платежи?</h3>
+                                                    <p class="body-s">Понятные ответы на распространённые вопросы о работе сервиса, оплате и обращении в поддержку.</p>
+                                                </div>
+                                            </div>
+                                            <div class="arrow-icon-outer-wrapper">
+                                                <div class="arrow-icon-inner-wrapper">
+                                                    <img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s icon-s-absolute"
+                                                    /><img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s"
+                                                    />
+                                                </div>
+                                            </div></div
+                                    ></a>
+                                </div>
+                                <div role="listitem" class="featured-articles-item w-dyn-item">
+                                    <a
+                                        data-w-id="45faef16-4761-dc0e-9091-6eb239ca8045"
+                                        href="quick-answers-to-common-concerns.html"
+                                        class="card w-inline-block"
+                                        ><div class="article-card">
+                                            <div class="title-l">
+                                                <div class="w-layout-vflex v-flex-xs">
+                                                    <h3 class="display-xs">Короткие ответы на частые вопросы</h3>
+                                                    <p class="body-s">Понятные ответы на распространённые вопросы о работе сервиса, оплате и обращении в поддержку.</p>
+                                                </div>
+                                            </div>
+                                            <div class="arrow-icon-outer-wrapper">
+                                                <div class="arrow-icon-inner-wrapper">
+                                                    <img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s icon-s-absolute"
+                                                    /><img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s"
+                                                    />
+                                                </div>
+                                            </div></div
+                                    ></a>
+                                </div>
+                                <div role="listitem" class="featured-articles-item w-dyn-item">
+                                    <a
+                                        data-w-id="45faef16-4761-dc0e-9091-6eb239ca8045"
+                                        href="contacting-support-for-help-with-general-inquiries.html"
+                                        class="card w-inline-block"
+                                        ><div class="article-card">
+                                            <div class="title-l">
+                                                <div class="w-layout-vflex v-flex-xs">
+                                                    <h3 class="display-xs">Как связаться с поддержкой по общим вопросам</h3>
+                                                    <p class="body-s">Понятные ответы на распространённые вопросы о работе сервиса, оплате и обращении в поддержку.</p>
+                                                </div>
+                                            </div>
+                                            <div class="arrow-icon-outer-wrapper">
+                                                <div class="arrow-icon-inner-wrapper">
+                                                    <img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s icon-s-absolute"
+                                                    /><img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s"
+                                                    />
+                                                </div>
+                                            </div></div
+                                    ></a>
+                                </div>
+                                <div role="listitem" class="featured-articles-item w-dyn-item">
+                                    <a
+                                        data-w-id="45faef16-4761-dc0e-9091-6eb239ca8045"
+                                        href="solving-common-problems-your-questions-answered.html"
+                                        class="card w-inline-block"
+                                        ><div class="article-card">
+                                            <div class="title-l">
+                                                <div class="w-layout-vflex v-flex-xs">
+                                                    <h3 class="display-xs">Решение типичных проблем: ответы на ваши вопросы</h3>
+                                                    <p class="body-s">Понятные ответы на распространённые вопросы о работе сервиса, оплате и обращении в поддержку.</p>
+                                                </div>
+                                            </div>
+                                            <div class="arrow-icon-outer-wrapper">
+                                                <div class="arrow-icon-inner-wrapper">
+                                                    <img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s icon-s-absolute"
+                                                    /><img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s"
+                                                    />
+                                                </div>
+                                            </div></div
+                                    ></a>
+                                </div>
+                                <div role="listitem" class="featured-articles-item w-dyn-item">
+                                    <a
+                                        data-w-id="45faef16-4761-dc0e-9091-6eb239ca8045"
+                                        href="getting-the-most-out-of-our-service.html"
+                                        class="card w-inline-block"
+                                        ><div class="article-card">
+                                            <div class="title-l">
+                                                <div class="w-layout-vflex v-flex-xs">
+                                                    <h3 class="display-xs">Как получить максимум от нашего сервиса</h3>
+                                                    <p class="body-s">Понятные ответы на распространённые вопросы о работе сервиса, оплате и обращении в поддержку.</p>
+                                                </div>
+                                            </div>
+                                            <div class="arrow-icon-outer-wrapper">
+                                                <div class="arrow-icon-inner-wrapper">
+                                                    <img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s icon-s-absolute"
+                                                    /><img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s"
+                                                    />
+                                                </div>
+                                            </div></div
+                                    ></a>
+                                </div>
+                                <div role="listitem" class="featured-articles-item w-dyn-item">
+                                    <a
+                                        data-w-id="45faef16-4761-dc0e-9091-6eb239ca8045"
+                                        href="issues-with-refunds-and-what-to-do.html"
+                                        class="card w-inline-block"
+                                        ><div class="article-card">
+                                            <div class="title-l">
+                                                <div class="w-layout-vflex v-flex-xs">
+                                                    <h3 class="display-xs">Проблемы с возвратами: что делать</h3>
+                                                    <p class="body-s">Понятные ответы на распространённые вопросы о работе сервиса, оплате и обращении в поддержку.</p>
+                                                </div>
+                                            </div>
+                                            <div class="arrow-icon-outer-wrapper">
+                                                <div class="arrow-icon-inner-wrapper">
+                                                    <img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s icon-s-absolute"
+                                                    /><img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s"
+                                                    />
+                                                </div>
+                                            </div></div
+                                    ></a>
+                                </div>
+                                <div role="listitem" class="featured-articles-item w-dyn-item">
+                                    <a
+                                        data-w-id="45faef16-4761-dc0e-9091-6eb239ca8045"
+                                        href="our-refund-policy-what-you-need-to-know.html"
+                                        class="card w-inline-block"
+                                        ><div class="article-card">
+                                            <div class="title-l">
+                                                <div class="w-layout-vflex v-flex-xs">
+                                                    <h3 class="display-xs">Наша политика возврата: что важно знать</h3>
+                                                    <p class="body-s">Понятные ответы на распространённые вопросы о работе сервиса, оплате и обращении в поддержку.</p>
+                                                </div>
+                                            </div>
+                                            <div class="arrow-icon-outer-wrapper">
+                                                <div class="arrow-icon-inner-wrapper">
+                                                    <img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s icon-s-absolute"
+                                                    /><img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s"
+                                                    />
+                                                </div>
+                                            </div></div
+                                    ></a>
+                                </div>
+                                <div role="listitem" class="featured-articles-item w-dyn-item">
+                                    <a
+                                        data-w-id="45faef16-4761-dc0e-9091-6eb239ca8045"
+                                        href="setting-up-your-account.html"
+                                        class="card w-inline-block"
+                                        ><div class="article-card">
+                                            <div class="title-l">
+                                                <div class="w-layout-vflex v-flex-xs">
+                                                    <h3 class="display-xs">Настройка аккаунта</h3>
+                                                    <p class="body-s">Пошаговое руководство по созданию и настройке аккаунта.</p>
+                                                </div>
+                                            </div>
+                                            <div class="arrow-icon-outer-wrapper">
+                                                <div class="arrow-icon-inner-wrapper">
+                                                    <img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s icon-s-absolute"
+                                                    /><img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s"
+                                                    />
+                                                </div>
+                                            </div></div
+                                    ></a>
+                                </div>
+                                <div role="listitem" class="featured-articles-item w-dyn-item">
+                                    <a
+                                        data-w-id="45faef16-4761-dc0e-9091-6eb239ca8045"
+                                        href="setting-your-profile-and-preferences.html"
+                                        class="card w-inline-block"
+                                        ><div class="article-card">
+                                            <div class="title-l">
+                                                <div class="w-layout-vflex v-flex-xs">
+                                                    <h3 class="display-xs">Настройка профиля и предпочтений</h3>
+                                                    <p class="body-s">Пошаговые инструкции и понятные примеры, которые упростят работу с профилем и его настройками.</p>
+                                                </div>
+                                            </div>
+                                            <div class="arrow-icon-outer-wrapper">
+                                                <div class="arrow-icon-inner-wrapper">
+                                                    <img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s icon-s-absolute"
+                                                    /><img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s"
+                                                    />
+                                                </div>
+                                            </div></div
+                                    ></a>
+                                </div>
+                                <div role="listitem" class="featured-articles-item w-dyn-item">
+                                    <a
+                                        data-w-id="45faef16-4761-dc0e-9091-6eb239ca8045"
+                                        href="a-short-guide-to-copyright-compliance.html"
+                                        class="card w-inline-block"
+                                        ><div class="article-card">
+                                            <div class="title-l">
+                                                <div class="w-layout-vflex v-flex-xs">
+                                                    <h3 class="display-xs">Краткое руководство по соблюдению авторских прав</h3>
+                                                    <p class="body-s">Основные принципы соблюдения авторских прав простыми словами и с полезными примерами.</p>
+                                                </div>
+                                            </div>
+                                            <div class="arrow-icon-outer-wrapper">
+                                                <div class="arrow-icon-inner-wrapper">
+                                                    <img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s icon-s-absolute"
+                                                    /><img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s"
+                                                    />
+                                                </div>
+                                            </div></div
+                                    ></a>
+                                </div>
+                                <div role="listitem" class="featured-articles-item w-dyn-item">
+                                    <a
+                                        data-w-id="45faef16-4761-dc0e-9091-6eb239ca8045"
+                                        href="what-you-need-to-know-about-copyright-laws.html"
+                                        class="card w-inline-block"
+                                        ><div class="article-card">
+                                            <div class="title-l">
+                                                <div class="w-layout-vflex v-flex-xs">
+                                                    <h3 class="display-xs">Что нужно знать об авторском праве</h3>
+                                                    <p class="body-s">Понятные ответы на распространённые вопросы о работе сервиса, оплате и обращении в поддержку.</p>
+                                                </div>
+                                            </div>
+                                            <div class="arrow-icon-outer-wrapper">
+                                                <div class="arrow-icon-inner-wrapper">
+                                                    <img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s icon-s-absolute"
+                                                    /><img
+                                                        src="img/icon-arrow.svg"
+                                                        loading="lazy"
+                                                        alt=""
+                                                        class="icon-s"
+                                                    />
+                                                </div>
+                                            </div></div
+                                    ></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="section section-footer">
+                <div class="container">
+                    <div class="footer-list">
+                        <div class="footer-list-item">
+                            <a href="index.html" class="nav-link nav-link-footer">Главная</a
+                            ><a href="categories.html" class="nav-link nav-link-footer">Категории</a
+                            ><a href="faq.html" class="nav-link nav-link-footer">Вопросы и ответы</a
+                            ><a href="support.html" class="nav-link nav-link-footer">Поддержка</a
+                            ><a href="search-articles.html" aria-current="page" class="nav-link nav-link-footer w--current"
+                                >Поиск</a
+                            ><a href="how-does-our-payments-work.html" class="nav-link nav-link-footer">Статья</a
+                            ><a href="faq.html" class="nav-link nav-link-footer">Категория</a>
+                        </div>
+                        <div class="footer-list-item">
+                            <a href="/admin/style-guide" class="nav-link nav-link-footer">Руководство по стилю</a
+                            ><a href="/admin/components" class="nav-link nav-link-footer">Компоненты</a
+                            ><a href="/admin/instructions" class="nav-link nav-link-footer">Инструкции</a
+                            ><a href="/admin/licenses" class="nav-link nav-link-footer">Лицензии</a
+                            ><a href="/admin/changelog" class="nav-link nav-link-footer">Список изменений</a>
+                        </div>
+                        <div class="footer-list-item">
+                            <div class="body">© Help — 2024. Работает на<a href="https://webflow.com" target="_blank" class="link">Webflow</a>.
+                            </div>
+                        </div>
+                        <div class="footer-list-item footer-list-item-icons">
+                            <a href="https://facebook.com" target="_blank" class="w-inline-block"
+                                ><img
+                                    src="img/icon-twitter.svg"
+                                    loading="lazy"
+                                    alt="Twitter"
+                                    class="icon-m" /></a
+                            ><a href="https://instagram.com" target="_blank" class="w-inline-block"
+                                ><img
+                                    src="img/icon-linkedin.svg"
+                                    loading="lazy"
+                                    alt="Linkedin"
+                                    class="icon-m"
+                            /></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <script
+            src="js/jquery-3.5.1.min.js"
+            type="text/javascript"
+        ></script>
+        <script
+            src="js/webflow.js"
+            type="text/javascript"
+        ></script>
+        <script
+            src="js/webflow.schunk.js"
+            type="text/javascript"
+        ></script>
+        <script
+            src="js/webflow.schunk_second.js"
+            type="text/javascript"
+        ></script>
+    </body>
+</html>
